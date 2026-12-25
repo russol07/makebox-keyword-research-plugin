@@ -7,12 +7,15 @@ Find the phrases buyers may type for your product, see how crowded each one is, 
 - **Find keywords.** Describe the product and get phrases that fit it.
 - **Compare keywords.** See estimated searches next to competing listings and why one phrase is the better choice.
 - **Keep your own list.** Save phrases in MakeBox, including those from an eRank export.
+- **Study a niche.** Demand, crowding, prices and product ideas.
+- **Learn from top listings.** The words and tags the first results share.
 
 ## Try it
 
 - "Find Etsy keywords for a handmade ceramic mug. Less crowded ones, please."
 - "Compare these tags and tell me which five to keep."
 - "Save the good ones from this eRank export to my keyword list."
+- "Is there room for pet memorial candles on Etsy?"
 
 ## The window in the chat
 
@@ -22,11 +25,11 @@ A map of your keywords: searches going up, competing listings going right. Tap t
 
 Research changes nothing. When you ask, Claude adds or removes phrases in your keyword list in MakeBox. This plugin does not change your Etsy listings.
 
-The plugin connects to the MakeBox server at `https://mcp.makebox.ai/mcp`. That server also has tools this plugin does not use, such as deleting listings, changing shop settings, working with orders and using your MakeBox AI allowance. Claude can use them only if you ask for that work.
+The plugin connects to the MakeBox server at `https://mcp.makebox.ai/mcp`. That server also has tools this plugin does not use, such as deleting listings, changing shop settings and working with orders. Claude can use them only if you ask for that work. The full niche report uses MakeBox listing credits, after you agree.
 
 ## What you need
 
-A MakeBox account gives the figures. You do not need to connect an Etsy shop for keyword research. Without an account Claude can suggest phrases by meaning, without figures.
+A MakeBox account gives the figures. The full niche report needs a Pro or Studio plan. You do not need to connect an Etsy shop for keyword research. Without an account Claude can suggest phrases by meaning, without figures.
 
 Sign in once: in Claude open Customize, Connectors, MakeBox, Connect. In Claude Code use `/mcp`, choose `makebox`, then Authenticate. MakeBox has a free allowance and paid plans. Your account page shows your plan and limits: https://app.makebox.ai/account
 

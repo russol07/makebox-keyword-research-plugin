@@ -1,7 +1,7 @@
 # Keyword rules
 
 - **Fit first.** A phrase must describe this item. A popular phrase for another item brings the wrong buyers.
-- **Figures are estimates** from the MakeBox keyword base. Say so once. They are not Etsy numbers.
+- **Figures are estimates** from the MakeBox keyword base. Say so once. They are not Etsy numbers. Show each figure exactly as the tool gave it, not rounded. Name one main phrase.
 - **No data is not zero.** Write "not measured".
 - **Very low figures** such as 1 or 2 searches mean little demand was seen. Do not call such a phrase an opportunity because few listings compete.
 - **Opportunity** in a tool result weighs searches against crowding. It is a hint, not a chance of ranking.
