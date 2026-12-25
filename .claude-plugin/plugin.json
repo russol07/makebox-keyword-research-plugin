@@ -1,0 +1,29 @@
+{
+  "name": "makebox-keyword-research",
+  "displayName": "Keyword Research for Etsy",
+  "version": "0.1.0",
+  "description": "Research Etsy keywords and tags: find phrases for your product, compare estimated searches with competing listings on one map, pick up to 13 and save them to your own keyword list. Bring your own eRank export if you have one.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "sales@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "repository": "https://github.com/russol07/makebox-keyword-research-plugin",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://makebox.ai/privacy",
+  "termsOfServiceUrl": "https://makebox.ai/terms",
+  "supportUrl": "https://makebox.ai/contact",
+  "keywords": [
+    "etsy keyword research",
+    "etsy keywords",
+    "keyword research",
+    "etsy tags",
+    "etsy tag generator",
+    "etsy seo",
+    "low competition keywords",
+    "etsy search terms",
+    "makebox"
+  ]
+}
